@@ -1,3 +1,4 @@
+## Note: The macFUSE community wiki has been moved to https://github.com/macfuse/community/wiki
 
 macFUSE (previously known as osxFUSE) allows you to extend macOS's native file handling capabilities via third-party file systems.
 
